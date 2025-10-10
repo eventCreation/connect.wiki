@@ -80,6 +80,7 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 
 **Class: Entrant**
+
 > Responsibilities:
 
 > -Sign up for event
@@ -98,45 +99,74 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 
 **Class: CommunityCentre**
-Responsibilities:
--hold events for respective CC
-Collaborators:
--Events
+
+> Responsibilities:
+
+> -hold events for respective CC
+
+> Collaborators:
+
+> -Events
 
 
 **Class: Event**
-Responsibilities:
-Represent
-Hold all entrants on waiting list
-Trigger lottery for available spots
-Collaborators:
-Entrants
-Organizers
+
+> Responsibilities:
+
+> -Represent
+
+> -Hold all entrants on waiting list
+
+> -Trigger lottery for available spots
+
+> Collaborators:
+
+> -Entrants
+
+> -Organizers
 
 
 **Class: EventSeries**
-Responsibilities:
-Represent series of events
-Collaborators:
-Events
+
+> -Responsibilities:
+
+> -Represent series of events
+
+> Collaborators:
+
+> -Events
 
 
 **Class: DatabaseQuery**
-Responsibilities:
-Manages all interactions (Store/Query/Remove) with database from User, Organizer, Entrant
-Collaborators:
-User
-Organizer
-Entrant
-Admin
-Event
+
+> Responsibilities:
+
+> -Manages all interactions (Store/Query/Remove) with database from User, Organizer, Entrant
+
+> Collaborators:
+
+> -User
+
+> -Organizer
+
+> -Entrant
+
+> -Admin
+
+> -Event
 
 
 **Class: Notification**
-Responsibilities:
-Deals with all notifications (updates whether some gets sampled or not, )
-Notify entrant when lottery completed
-Collaborators:
-Entrants
-Events
+
+> Responsibilities:
+
+> -Deals with all notifications (updates whether some gets sampled or not, )
+
+> -Notify entrant when lottery completed
+
+> Collaborators:
+
+> -Entrants
+
+> -Events
 
