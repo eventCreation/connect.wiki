@@ -34,3 +34,82 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 ### Object-Oriented Analysis (CRC Cards)
 
+**Class: <<abstract>> User**
+Responsibilities:  
+-Stores information about a user: username, password, display name, permission level.
+Collaborators: 
+-DatabaseQuery(to determine user type?)
+
+
+**Class: Admin**
+Responsibilities:
+-Monitor event planning app
+Collaborators:
+-Events
+
+
+**Class: Organizer**
+Responsibilities:
+-Create event
+-Trigger lottery
+-upload event poster image
+-Generate QR code
+Collaborators: 
+-Events
+-Entrant
+
+
+**Class: Entrant**
+Responsibilities:
+-Sign up for event
+-Accept or decline invitation to event
+-Search for specific events
+-Cancel participation in event
+-Stores availability 
+Collaborators:
+-Events
+
+
+**Class: CommunityCentre**
+Responsibilities:
+-hold events for respective CC
+Collaborators:
+-Events
+
+
+**Class: Event**
+Responsibilities:
+Represent
+Hold all entrants on waiting list
+Trigger lottery for available spots
+Collaborators:
+Entrants
+Organizers
+
+
+**Class: EventSeries**
+Responsibilities:
+Represent series of events
+Collaborators:
+Events
+
+
+**Class: DatabaseQuery**
+Responsibilities:
+Manages all interactions (Store/Query/Remove) with database from User, Organizer, Entrant
+Collaborators:
+User
+Organizer
+Entrant
+Admin
+Event
+
+
+**Class: Notification**
+Responsibilities:
+Deals with all notifications (updates whether some gets sampled or not, )
+Notify entrant when lottery completed
+Collaborators:
+Entrants
+Events
+
