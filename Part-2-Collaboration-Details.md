@@ -49,45 +49,52 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 **Class: Admin**
 
-Responsibilities:
+> Responsibilities:
 
--Monitor event planning app
+> -Monitor event planning app
 
-Collaborators:
+> Collaborators:
 
--Events
+> -Events
 
 
 
 **Class: Organizer**
 
-Responsibilities:
+> Responsibilities:
 
--Create event
+> -Create event
 
--Trigger lottery
+> -Trigger lottery
 
--upload event poster image
+> -upload event poster image
 
--Generate QR code
+> -Generate QR code
 
-Collaborators: 
+> Collaborators: 
 
--Events
+> -Events
 
--Entrant
+> -Entrant
 
 
 
 **Class: Entrant**
-Responsibilities:
--Sign up for event
--Accept or decline invitation to event
--Search for specific events
--Cancel participation in event
--Stores availability 
-Collaborators:
--Events
+> Responsibilities:
+
+> -Sign up for event
+
+> -Accept or decline invitation to event
+
+> -Search for specific events
+
+> -Cancel participation in event
+
+> -Stores availability 
+
+> Collaborators:
+
+> -Events
 
 
 **Class: CommunityCentre**
