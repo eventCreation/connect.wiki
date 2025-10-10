@@ -27,5 +27,5 @@ Xander: 01.02.02, 01.02.04, 01.05.01, 01.06.01, 02.01.04, 02.06.02, 02.07.02, 03
 ### Mockups and Storyboards
 
   Entrant:  
-Organizer:  https://drive.google.com/file/d/1-tkzLSn2OH_zjFbBHXH1k9auVbH8GqiK/view?usp=drive_link
+Organizer:  https://drive.google.com/file/d/1-tkzLSn2OH_zjFbBHXH1k9auVbH8GqiK/view?usp=drive_link  
     Admin:  
