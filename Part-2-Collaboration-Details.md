@@ -35,7 +35,8 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 ### Object-Oriented Analysis (CRC Cards)
 
 **Class: <<abstract>> User**
-Responsibilities:  
+
+Responsibilities: 
 -Stores information about a user: username, password, display name, permission level.
 Collaborators: 
 -DatabaseQuery(to determine user type?)
