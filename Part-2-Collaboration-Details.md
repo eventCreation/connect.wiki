@@ -34,30 +34,48 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 ### Object-Oriented Analysis (CRC Cards)
 
-**Class: <<abstract>> User**
+**Class: <abstract> User**
 
 Responsibilities: 
+
 -Stores information about a user: username, password, display name, permission level.
+
 Collaborators: 
+
 -DatabaseQuery(to determine user type?)
 
 
+
 **Class: Admin**
+
 Responsibilities:
+
 -Monitor event planning app
+
 Collaborators:
+
 -Events
+
 
 
 **Class: Organizer**
+
 Responsibilities:
+
 -Create event
+
 -Trigger lottery
+
 -upload event poster image
+
 -Generate QR code
+
 Collaborators: 
+
 -Events
+
 -Entrant
+
 
 
 **Class: Entrant**
