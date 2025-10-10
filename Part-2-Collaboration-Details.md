@@ -5,6 +5,7 @@ Welcome to the sleepy-connect wiki!
 Team Discord: https://discord.gg/gzX96tku
 
 First meeting: Thursday October 9, 2025 @4:00
+* In meeting one we made the CRC cards, divided the issues between groups members, decided issue format, and created a few issues together as example
 
 ---
 
