@@ -49,11 +49,11 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 **Class: Admin**
 
-> Responsibilities:
+> **Responsibilities**:
 
 > -Monitor event planning app
 
-> Collaborators:
+> **Collaborators**:
 
 > -Events
 
@@ -61,7 +61,7 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 **Class: Organizer**
 
-> Responsibilities:
+> **Responsibilities**:
 
 > -Create event
 
@@ -71,7 +71,7 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 > -Generate QR code
 
-> Collaborators: 
+> **Collaborators**: 
 
 > -Events
 
@@ -81,7 +81,7 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 **Class: Entrant**
 
-> Responsibilities:
+> **Responsibilities**:
 
 > -Sign up for event
 
@@ -93,25 +93,25 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 > -Stores availability 
 
-> Collaborators:
+> **Collaborators**:
 
 > -Events
 
 
 **Class: CommunityCentre**
 
-> Responsibilities:
+> **Responsibilities**:
 
 > -hold events for respective CC
 
-> Collaborators:
+> **Collaborators**:
 
 > -Events
 
 
 **Class: Event**
 
-> Responsibilities:
+> **Responsibilities**:
 
 > -Represent
 
@@ -119,7 +119,7 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 > -Trigger lottery for available spots
 
-> Collaborators:
+> **Collaborators**:
 
 > -Entrants
 
@@ -128,22 +128,22 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 **Class: EventSeries**
 
-> -Responsibilities:
+> **Responsibilities**:
 
 > -Represent series of events
 
-> Collaborators:
+> **Collaborators**:
 
 > -Events
 
 
 **Class: DatabaseQuery**
 
-> Responsibilities:
+> **Responsibilities**:
 
 > -Manages all interactions (Store/Query/Remove) with database from User, Organizer, Entrant
 
-> Collaborators:
+> **Collaborators**:
 
 > -User
 
@@ -158,13 +158,13 @@ Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?u
 
 **Class: Notification**
 
-> Responsibilities:
+> **Responsibilities**:
 
 > -Deals with all notifications (updates whether some gets sampled or not, )
 
 > -Notify entrant when lottery completed
 
-> Collaborators:
+> **Collaborators**:
 
 > -Entrants
 
