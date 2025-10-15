@@ -32,9 +32,6 @@ Entrant:  https://drive.google.com/file/d/1xOHKfdYPqtgm-SRJYxGlQ1G4R3tXlGvn/view
 Organizer:  https://drive.google.com/file/d/1-tkzLSn2OH_zjFbBHXH1k9auVbH8GqiK/view?usp=drive_link  
 Admin:  https://drive.google.com/file/d/1Kltb1KYuH3-idd0iM2IJDFZRXLq_XF-l/view?usp=drive_link  
 
-Organizer:
-<img width="1111" height="1721" alt="ProjectSleepyOrganizer" src="https://github.com/user-attachments/assets/292fa663-33a5-48d8-8851-5a56b5a8b2ee" />
-
 ---
 
 ### Object-Oriented Analysis (CRC Cards)
