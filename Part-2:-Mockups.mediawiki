@@ -4,7 +4,8 @@
 
 ## Organizer Mockup
 
-<img width="2724" height="3413" alt="Organizer-Sleepy" src="https://github.com/user-attachments/assets/1b63482e-3f29-42e1-8fc3-b4a6954df1d7" />
+<img width="2724" height="4574" alt="sleepy" src="https://github.com/user-attachments/assets/ba45da1f-6065-4dc5-a005-329fc00a7c76" />
+
 
 ## Administrator Mockup
 
