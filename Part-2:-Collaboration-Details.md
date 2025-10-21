@@ -5,6 +5,12 @@ Welcome to the sleepy-connect wiki!
 First meeting: Thursday October 9, 2025 @4:00
 * In meeting one we made the CRC cards, divided the issues between groups members, decided issue format, and created a few issues together as example
 
+Second meeting: Tuesday October 14, 2025
+
+Third meeting: Tuesday October 21, 2025
+
++various small meetings and informal inline group discussions multiple times a week
+
 ---
 
 ### Issue assignments:  
