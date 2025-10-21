@@ -1,13 +1,13 @@
-## Entrant Mockup
+Entrant Mockup
 
 <img width="6198" height="3438" alt="sleepy (2)" src="https://github.com/user-attachments/assets/18650b6a-6345-4893-9f2a-5cf4a3bcd647" />
 
 
-## Organizer Mockup
+Organizer Mockup
 
 <img width="2724" height="4574" alt="sleepy" src="https://github.com/user-attachments/assets/ba45da1f-6065-4dc5-a005-329fc00a7c76" />
 
 
-## Administrator Mockup
+Administrator Mockup
 
 <img width="3365" height="3557" alt="sleepy (1)" src="https://github.com/user-attachments/assets/b9dce328-9c17-4861-9701-4f4919af5e59" />
