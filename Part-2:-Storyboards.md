@@ -1,4 +1,4 @@
 put figma screenshots here
 
 
-<img width="6415" height="2000" alt="storyboards" src="https://github.com/user-attachments/assets/61648c04-69a3-4740-aac9-e934daf7f895" />
+<img width="6415" height="1500" alt="storyboards" src="https://github.com/user-attachments/assets/61648c04-69a3-4740-aac9-e934daf7f895" />
