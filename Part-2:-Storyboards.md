@@ -1,6 +1,6 @@
 ## entrant storyboards
 
-<img width="3923" height="4000" alt="storyboards (1)" src="https://github.com/user-attachments/assets/864c2a31-71c9-4cb7-a777-8212d3015904" />
+<img width="3923" height="3800" alt="storyboards (1)" src="https://github.com/user-attachments/assets/864c2a31-71c9-4cb7-a777-8212d3015904" />
 
 
 
