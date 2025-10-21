@@ -1,23 +1,25 @@
-## Class: \<abstract\> User  
+# Class: \<abstract\> User  
 
-### Responsibilities:
+### Responsibilities
+
 - Stores basic user information: username, password, permission level.
+- Log in or sign up for the app
 
-### Collaborators:
+### Collaborators
 
 - Database
 
  
-## Class: Admin
+# Class: Admin
 
-### Responsibilities:
+### Responsibilities
 
 - Monitor event planning app
 - Browse events, entrants, images to be removed if necessary
 - Remove organizers that violate app policy
 - Review notification logs
 
-### Collaborators:
+### Collaborators
 
 - Events
 - Entrants
@@ -25,9 +27,9 @@
 - Notification
 
   
-## Class: Organizer
+# Class: Organizer
 
-### Responsibilities:
+### Responsibilities
 
 - Create events and edit event details
     - Includes event posters
@@ -36,12 +38,13 @@
 - Manage event waitlist, invited list, cancelled list, enrolled list
     - Cancel entrants that do not sign up
     - Export CSV of final enrolled list
+    - View entrants on a given waitlist on a map
 - Select entrants to be drawn from waitlist
     - Redraw when entrants cancel or are cancelled
 - Notify invited entrants they were drawn
 - Send notifications to entrants in the waitlist, invited list, and cancelled list
 
-### Collaborators: 
+### Collaborators
 
 - Events
 - Entrant
@@ -52,81 +55,154 @@
 - Notification
 
   
-## Class: Entrant
+# Class: Entrant
 
-### Responsibilities:
+### Responsibilities
 
-- Sign up for event
-- Accept or decline invitation to event
-- Search for specific events
-- Cancel participation in event
-- Stores availability 
+- Manage profile: record, edit, or delete name, email, phone no.
+- Sign up for/leave event waitlists
+- Accept or decline event invitations
+    - Includes signing up from event details
+- Browse events with/without filters
+    - View event and lottery selection details
+- View event history
+- View notifications
+    - Manage notifications by turning them on/off
 
-### Collaborators:
+### Collaborators
 
-- Events
-
-  
-## Class: CommunityCentre
-
-### Responsibilities:
-
-- hold events for respective CC
-
-### Collaborators:
-
-- Events
+- Event
+- Waitlist
+- Notification
+- EventHistory
 
   
-## Class: Event
+# Class: CommunityCentre
 
-### Responsibilities:
+### Responsibilities
 
-- Represent
-- Hold all entrants on waiting list
-- Trigger lottery for available spots
+- Record events it's hosting
 
-### Collaborators:
+### Collaborators
 
-- Entrants
-- Organizers
+- Event
 
   
-## Class: EventSeries
+# Class: Event
 
-### Responsibilities:
+### Responsibilities
 
-- Represent series of events
+- Encapsulate event details and provide ways to set/edit them
+- Keep track of its waitlist, invited list, cancelled list, enrolled list
 
-### Collaborators:
+### Collaborators
 
-- Events
+- Entrant
+- Organizer
+- Waitlist
+- InvitedList
+- CancelledList
+- EnrolledList
 
   
-## Class: DatabaseQuery
+# Class: Database
 
-### Responsibilities:
+### Responsibilities
 
-- Manages all interactions (Store/Query/Remove) with database from User, Organizer, Entrant
+- Store user and event details
+- Update/Return user and event details as resquested
 
-### Collaborators:
+### Collaborators
 
 - User
 - Organizer
 - Entrant
 - Admin
 - Event
+- Waitlist
+- InvitedList
+- CancelledList
+- EnrolledList
 
   
-## Class: Notification  
+# Class: Notification  
 
-### Responsibilities:
+### Responsibilities
 
-- Deals with all notifications (updates whether some gets sampled or not, )
-- Notify entrant when lottery completed
+- Inform entrants of their waitlist lottery status
+- Inform entrants of messages from organizers
 
-### Collaborators:
+### Collaborators
 
-- Entrants
-- Events
+- Entrant
+- Organizer
+- Event
 
+
+# Class: Waitlist
+
+### Responsibilities
+
+- Keep track of when entrants want to be invited to events
+- Randomly select entrants in it
+- Inform organizers of entrants that waitlist for an event
+
+### Collaborators
+
+- Entrant
+- Event
+- Organizer
+
+
+# Class: InvitedList
+
+### Responsibilities
+
+- Keep track of entrants that are invited to an event
+    - Remove entrants that are cancelled
+
+### Collaborators
+
+- Entrant
+- Event
+- Organizer
+- CancelledList
+
+
+# Class: CancelledList
+
+### Responsibilities
+
+- Keep track of entrants that are cancelled by the organizer
+
+### Collaborators
+
+- Entrant
+- Organizer
+- Event
+
+
+# Class: EnrolledList
+
+### Responsibilities
+
+- Keep track of entrants that are enrolled for an event
+- Create CSV file when organizer requests for the final list of enrolled entrants
+
+### Collaborators
+
+- Entrant
+- Organizer
+- Event
+
+
+# Class: EventHistory
+
+### Responsibilities
+
+- Record its entrant's status with current and previous events
+
+### Collaborators
+
+- Entrant
+- Event
