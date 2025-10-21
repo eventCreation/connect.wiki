@@ -206,3 +206,15 @@
 
 - Entrant
 - Event
+
+
+# Class: Camera
+
+### Responsibilites
+
+- scan event QR code and return its event id to the entrant using it
+
+### Collaborators
+
+- Event
+- Entrant
