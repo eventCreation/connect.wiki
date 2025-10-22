@@ -1,5 +1,5 @@
-Welcome to the sleepy-connect wiki!<br>
-Team members:<br>
+Welcome to the sleepy-connect wiki!<br><br>
+Team members:<br><br>
 Amelia<br>
 Cameron<br>
 Levent<br>
