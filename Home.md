@@ -1,4 +1,4 @@
-Welcome to the sleepy-connect wiki! \
+Welcome to the sleepy-connect wiki!  
 
 Team members: \
 
