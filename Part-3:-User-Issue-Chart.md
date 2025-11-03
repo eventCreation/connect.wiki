@@ -12,3 +12,4 @@ Simply rename the placeholder value, if extra placeholders exist simply delete t
 
 ### Notes
 - sam's working on US 02.01.01 subissue (issue #75: create event)
+- US 02.07.03 is implemented but cannot be tested as of November 3rd, 2025. Needs further development later when other US are finished.
