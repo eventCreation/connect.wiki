@@ -7,5 +7,5 @@ Simply rename the placeholder value, if extra placeholders exist simply delete t
 | crsimard |  placeholder | placeholder✅ | placeholder | placeholder | placeholder | placeholder | placeholder |
 | levent |  02.07.03 (High Prio) |  02.06.04 (High Prio) | 02.05.03 (High Prio) | 02.06.05 | 02.02.02 ✅ | 03.02.01 | 03.06.01 |
 | dudiy |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
-| samuelgo |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
+| samuelgo | 02.01.01 (create event) (H) | 02.01.04 (H) | 02.02.01 (H) | 02.04.01 (L) | placeholder | placeholder |
 | jankalih |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
