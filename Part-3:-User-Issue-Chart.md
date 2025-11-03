@@ -9,3 +9,6 @@ Simply rename the placeholder value, if extra placeholders exist simply delete t
 | dudiy |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
 | samuelgo | 02.01.01 (#75) (H) | 02.01.04 (H) | 02.02.01 (H) | 02.04.01 (L) |  |  |
 | jankalih |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
+
+### Notes
+- sam's working on US 02.01.01 subissue (issue #75: create event)
