@@ -1,7 +1,7 @@
 ### Placeholders are in place so everyone can record what they plan to do, remember to copy paste the check mark (✅) whenever you finish a user story.
 Simply rename the placeholder value, if extra placeholders exist simply delete them in your row d-(-_-)-b
 
-| CCID    | User Stories | | | | | | |
+| CCID    | User Issues | | | | | | |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | aatessie  | #82 | #83 | #87| placeholder | placeholder | placeholder | placeholder |
 | crsimard |  placeholder | placeholder✅ | placeholder | placeholder | placeholder | placeholder | placeholder |
