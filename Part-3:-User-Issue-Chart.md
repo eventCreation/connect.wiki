@@ -3,7 +3,7 @@ Simply rename the placeholder value, if extra placeholders exist simply delete t
 
 | CCID    | User Stories | | | | | | |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| aatessie  | placeholder ✅ | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
+| aatessie  | #82 | #83 | #87| placeholder | placeholder | placeholder | placeholder |
 | crsimard |  placeholder | placeholder✅ | placeholder | placeholder | placeholder | placeholder | placeholder |
 | levent |  02.07.03 ✅ (High Prio) |  02.06.04 (High Prio) | 02.05.03 (High Prio) | 02.06.05 | 02.02.02 ✅ | 03.02.01 | 03.06.01 |
 | dudiy |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
