@@ -1,12 +1,23 @@
 ## Work Breakdown
-- sam
+- Sasha
+  - Worked on everything relating to the backend.
+       - Created a draft for how the entire backend will look like.
+       - Created Entrant (User), Event, Community Centre, Image objects to store.
+       - Created DALs (Data Access Layer) objects to abstract firebase from UI people. These are EntrantDAL, EventDAL, CommunityCentreDAL.
+  - Debugged and fixed the CreateEventScreen to properly interact with the database.
+  - Helped Amelia with creating the Profile update screen.
+  - Helped with displaying Community Centers in the community center screen.
+  - Helped with displaying events after clicking on a Community Centre.
+- Amelia
+- Sam
   - mostly worked on the create event screen backend and ui
   - started the backend for the event details screen
-- xander
+- Xander
   - mainly worked on notifications (backend and ui) 
   - helped with implementing navigation bar and profile fragment
 - Cam
   - worked on QR code generation for events and implementation with edit event page
+- Levent
 
 ## Addressing Feedback
 - 01.06.01 was assumed as low risk because there are other ways to gain access to the event details. The function breaking would have a relatively lower effect on user functionality but it could certainly be mid risk.
