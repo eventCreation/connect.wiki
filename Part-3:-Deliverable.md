@@ -32,6 +32,8 @@
 - Cam
   - worked on QR code generation for events and implementation with edit event page
 - Levent
+  - started code for assigned issues
+
 
 ## Addressing Feedback
 - 01.06.01 was assumed as low risk because there are other ways to gain access to the event details. The function breaking would have a relatively lower effect on user functionality but it could certainly be mid risk.
