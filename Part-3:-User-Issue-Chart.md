@@ -14,3 +14,4 @@ Simply rename the placeholder value, if extra placeholders exist simply delete t
 - sam's working on US 02.01.01 subissue (issue #75: create event)
 - US 02.07.03 is implemented but cannot be tested as of November 3rd, 2025. Needs further development later when other US are finished.
 - High Prio for levent means items that MUST be done by the halfway point. Every other issue is a feature that could be done at the halfway point to assist other group members or help in visualizing the app
+- sasha has been working on the database updating and data retrieval
