@@ -5,7 +5,7 @@ Simply rename the placeholder value, if extra placeholders exist simply delete t
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | aatessie  | #82 | #83 | #87| placeholder | placeholder | placeholder | placeholder |
 | crsimard |  placeholder | placeholder✅ | placeholder | placeholder | placeholder | placeholder | placeholder |
-| levent |  02.07.03 ✅ (High Prio) |  02.06.04 ✅ (High Prio)  | 02.05.03 (High Prio) | 02.06.05 ✅ | 02.02.02 ✅ Sub-Issue TODO | 03.02.01 | 03.06.01 |
+| levent |  02.07.03 ✅ (High Prio) |  02.06.04 ✅ (High Prio)  | 02.05.03 ✅ (High Prio) | 02.06.05 ✅ | 02.02.02 ✅ Sub-Issue TODO | 03.02.01 | 03.06.01 |
 | dudiy |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
 | samuelgo | 02.01.01 (#75) (H) | 02.01.04 (H) | 02.02.01 (H) | 02.04.01 (L) |  |  |
 | jankalih |  placeholder | placeholder | placeholder | placeholder | placeholder | placeholder | placeholder |
