@@ -18,6 +18,9 @@
     - ui for organizer creating events: fragment_event_manager
     - profile ui: fragment_profile
   - implemented showing lottery details
+  - Helped Sasha with creating the Profile update screen.
+  - Helped with displaying Community Centers in the community center screen.
+  - Helped with displaying events after clicking on a Community Centre.
 - Sam
   - mostly worked on the create event screen backend and ui
     - fragment_edit_event and CreateEventFragment class
