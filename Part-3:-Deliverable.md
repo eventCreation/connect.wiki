@@ -54,7 +54,8 @@ We've primarily been focussed on development work and have therefore not built m
 We've primarily been focussed on development and completing manual tasks. Due to our busy schedules, we've elected to focus on feature creation and manual testing rather than spending time on test automation.
 
 ## Object-oriented design
-(Link to UML diagram[thank you Amelia, big ups to you])
+See UML diagram page
+Could not fully complete my apologies -Amelia
 
 ## Product Backlog
 
