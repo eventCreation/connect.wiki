@@ -9,6 +9,15 @@
   - Helped with displaying Community Centers in the community center screen.
   - Helped with displaying events after clicking on a Community Centre.
 - Amelia
+  - made ui for most of the screens
+    - listview item view layouts
+    - entrant manager list fragments: fragment_waitlist, fragment_invited_list, fragment_cancelled_list, fragment_enrolled_list
+    - event details ui: fragment_event_details
+    - ui for searching events by location: fragment_event_display, fragment_location_display
+    - entrant's events ui: fragment_my_events
+    - ui for organizer creating events: fragment_event_manager
+    - profile ui: fragment_profile
+  - implemented showing lottery details
 - Sam
   - mostly worked on the create event screen backend and ui
   - started the backend for the event details screen
