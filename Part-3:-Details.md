@@ -5,19 +5,22 @@
 - xander
   - mainly worked on notifications (backend and ui) 
   - helped with implementing navigation bar and profile fragment
+- Cam
+  - worked on QR code generation for events and implementation with edit event page
 
 ## Addressing Feedback
-- 01.06.01 was assumed as low risk because there are other ways to gain access to the event details. The function breaking would have a relatively lower effect on user functionality but it could certainly be mid risk. When first reading 02.01.01, we thought it was just about the QR code and it had the same reason as above. Upon re-reading we realized it was also the issue that handles event creation but we forgot to edit the risk.
+- 01.06.01 was assumed as low risk because there are other ways to gain access to the event details. The function breaking would have a relatively lower effect on user functionality but it could certainly be mid risk.
+- When first reading 02.01.01, we thought it was just about the QR code and it had the same reason as above. Upon re-reading we realized it was also the issue that handles event creation but we forgot to edit the risk.
 - login/register functionality was updated to be not required at the start
 - subissues were added to large User Stories, such as (QR code one, can't remember off the dome)
 - we've been editing US names to paraphrase the issue, instead of just the number(can be seen in the Issues section on Github)
 - 
 
 ## Code Base
-(link to code in github repo here)
+Available for viewing on our Github repo at the following link: https://github.com/CMPUT301F25sleepy/sleepy-connect
 
 ## Code Documentation
-We've primarily been focussed on development work and have therefore not built much generated documentation. Many comments are in the code for development purposes.
+We've primarily been focussed on development work and have therefore not built much generated documentation. Many comments still exist in the code to aid with development and code understanding.
 (link to generated javadocs here)
 
 ## Test Cases
