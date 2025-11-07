@@ -32,7 +32,7 @@
 - Cam
   - worked on QR code generation for events and implementation with edit event page
 - Levent
-  - started code for assigned issues
+  - wokred on code for assigned issues
 
 
 ## Addressing Feedback
