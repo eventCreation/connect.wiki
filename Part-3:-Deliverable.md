@@ -23,6 +23,9 @@
     - fragment_edit_event and CreateEventFragment class
   - implemented the backend for the event details screen (screen when event is clicked)
     - EventDetailsFragment
+  - created UserViewModel and EventViewModel
+    - UserViewModel provides access of the current user's data to fragments
+    - EventViewModel provides EventDetailsFragment details on the selected event from the listview
 - Xander
   - mainly worked on notifications (backend and ui) 
   - helped with implementing navigation bar and profile fragment
