@@ -53,23 +53,27 @@ Available for viewing on our Github repo at the following link: https://github.c
 
 ## Code Documentation
 We've primarily been focussed on development work and have therefore not built much generated documentation. Many comments still exist in the code to aid with development and code understanding.
-(link to generated javadocs here)
+Current javadocs can be found here in the Github repo: https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/javadocs
 
 ## Test Cases
-We've primarily been focussed on development and completing manual tasks. Due to our busy schedules, we've elected to focus on feature creation and manual testing rather than spending time on test automation.
+We've primarily been focussed on development and completing manual tasks. Due to our busy schedules, we've elected to focus on feature creation and short manual testing rather than investing dev time on test automation.
+Unit testing folder: https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/src/test/java/com/example/sleepy_connect/qrcodeUtil
+Intent testing folder: https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/src/androidTest/java/com/example/sleepy_connect
 
 ## Object-oriented design
 See UML diagram page (Could not fully complete my apologies -Amelia)
 
 ## Product Backlog
+See Issues tab for current status of issues.
 
 ## User Interface Mockups, Storyboards
-Have remained mostly unchanged
+Have remained mostly unchanged.
 
 ## Demonstration
+We intend to continue working on integrating our features during Reading Week to present an app that contains our core functionality for November 18.
 
 ## Tool Use
-You can find our meeting minutes in the Wiki here on Github.
+You can find our meeting minutes in the Wiki here on Github. Pull requests, issue updates, are all found here under the projects and issues tabs.
 
 ## Notes
 
