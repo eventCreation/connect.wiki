@@ -20,7 +20,9 @@
   - implemented showing lottery details
 - Sam
   - mostly worked on the create event screen backend and ui
+    - fragment_edit_event and CreateEventFragment class
   - started the backend for the event details screen
+    - EventDetailsFragment
 - Xander
   - mainly worked on notifications (backend and ui) 
   - helped with implementing navigation bar and profile fragment
