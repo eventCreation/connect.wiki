@@ -12,9 +12,11 @@
 - 01.06.01 was assumed as low risk because there are other ways to gain access to the event details. The function breaking would have a relatively lower effect on user functionality but it could certainly be mid risk.
 - When first reading 02.01.01, we thought it was just about the QR code and it had the same reason as above. Upon re-reading we realized it was also the issue that handles event creation but we forgot to edit the risk.
 - login/register functionality was updated to be not required at the start
-- subissues were added to large User Stories, such as (QR code one, can't remember off the dome)
+- subissues were added to large User Stories, such as 02.01.01, Event Creation and QR Code generation
 - we've been editing US names to paraphrase the issue, instead of just the number(can be seen in the Issues section on Github)
-- 
+- the primary tool we used to generate our mockups was Figma
+- in the Figma page itself, the pages are titled according to the User Stories. While this wasn't visible in the images captured for part 2 deliverables, they are visible to us as we prototype and develop.
+- the QR code was removed from the organizer's create event screen. It is now shown in a separate fragment to allow the organizer to take a screenshot, which can then be placed on the event poster
 
 ## Code Base
 Available for viewing on our Github repo at the following link: https://github.com/CMPUT301F25sleepy/sleepy-connect
