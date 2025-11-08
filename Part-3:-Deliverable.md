@@ -35,7 +35,7 @@
 - Cam
   - worked on QR code generation for events and implementation with edit event page
 - Levent
-  - wokred on code for assigned issues
+  - worked on code for assigned issues
 
 
 ## Addressing Feedback
