@@ -30,8 +30,10 @@
     - UserViewModel provides access of the current user's data to fragments
     - EventViewModel provides EventDetailsFragment details on the selected event from the listview
 - Xander
-  - mainly worked on notifications (backend and ui) 
-  - helped with implementing navigation bar and profile fragment
+  - Mainly worked on notifications (backend and ui) 
+  - Implemented Alerts page
+  - Helped with implementing navigation bar and profile fragment
+  - Helped with setting up adapters for lists
 - Cam
   - worked on QR code generation for events and implementation with edit event page
 - Levent
