@@ -4,7 +4,7 @@ pink background = all classes are closely related to each other/ all work toward
 
 yellow background = representations of classes to declutter diagram
 
-{} = classes that are all contained within the top most class
+{} = classes that are all contained within the top most class file
 
 blue class = implemented or partially implemented classes
 
