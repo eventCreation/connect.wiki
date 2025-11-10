@@ -9,6 +9,7 @@
   - Helped with displaying Community Centers in the community center screen.
   - Helped with displaying events after clicking on a Community Centre.
 - Amelia
+  - made the UML diagram
   - made ui for most of the screens
     - listview item view layouts
     - entrant manager list fragments: fragment_waitlist, fragment_invited_list, fragment_cancelled_list, fragment_enrolled_list
@@ -63,8 +64,7 @@ Unit testing folder: https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/ma
 Intent testing folder: https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/src/androidTest/java/com/example/sleepy_connect
 
 ## Object-oriented design
-See UML diagram page (Could not fully complete my apologies -Amelia)
-
+See UML diagram page
 ## Product Backlog
 See Issues tab for current status of issues.
 
