@@ -1,1 +1,8 @@
+green background = all classes are in the same package
+pink background = all classes are closely related to each other/ all work towards the same issues
+yellow background = representations of classes to declutter diagram
+{} = classes that are all contained within the top most class
+blue class = implemented or partially implemented classes
+white class = unimplemented classes
+
 <img width="5354" height="5203" alt="Blank diagram (2)" src="https://github.com/user-attachments/assets/a96e78c8-48da-4491-957b-f8652060ab9c" />
