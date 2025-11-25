@@ -22,5 +22,5 @@
   - (complete) fix viewmodel issue 
     - issue details: admin activity viewmodel use modifies navigation activity viewmodel
 - Amelia
-   -Began issue 01.01.04 : filtering events
-   -
+  - began event filtering
+  - added progress bars to the event manager to add a visual for the organizer 
