@@ -28,3 +28,4 @@
   - implmented a switch to the admin layout through a password on the profile page
   - completed US 01.01.03 so that only open events are shown
   - finished US 02.06.05 to display the user names in the csv file
+  - lots of general layout fixes and UI optimization
