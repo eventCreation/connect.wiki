@@ -21,6 +21,6 @@
     - maybe move function to entrant class for 01.02.04
   - (complete) fix viewmodel issue 
     - issue details: admin activity viewmodel use modifies navigation activity viewmodel
--Amelia
+- Amelia
    -Began issue 01.01.04 : filtering events
    -
