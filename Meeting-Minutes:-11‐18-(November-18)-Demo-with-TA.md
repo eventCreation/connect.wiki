@@ -12,4 +12,5 @@
   - update edit event to edit poster
   - fix delete profile to delete created events 
     - maybe move function to entrant class for 01.02.04
-  - fix viewmodel issue where admin activity viewmodel use modifies navigation activity viewmodel
+  - (complete) fix viewmodel issue 
+    - issue details: admin activity viewmodel use modifies navigation activity viewmodel
