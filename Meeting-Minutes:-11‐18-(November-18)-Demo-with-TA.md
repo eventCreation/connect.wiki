@@ -9,7 +9,7 @@
       - can be implemented better
     - 03.04.01, 03.01.01 : browse (complete) + remove events
   - (complete) 01.02.04 : user deletes their profile
-  - update edit event to edit poster
+  - (complete) update edit event to edit poster
   - fix delete profile to delete created events 
     - maybe move function to entrant class for 01.02.04
   - (complete) fix viewmodel issue 
