@@ -5,7 +5,8 @@
   - Admin US
     - (complete) 03.05.01, 03.02.01, 03.07.01 : browse + remove profiles
     - (complete) 03.06.01, 03.02.01 : browse + remove images
-    - 03.08.01 : browse notifications
+    - (complete) 03.08.01 : browse notifications
+      - can be implemented better
     - 03.04.01, 03.01.01 : browse + remove events
   - 01.02.04 : user deletes their profile
   - update edit event to edit poster
