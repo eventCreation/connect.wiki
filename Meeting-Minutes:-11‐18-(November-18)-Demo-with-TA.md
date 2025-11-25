@@ -1,4 +1,11 @@
-***Insert Meeting Minutes***  
+# November 18 2025 meeting minutes with TA Hareeme
+- went through demo of app. no major issues, though we are lacking unit tests.
+- main priority should be getting all functionality working.
+- live demo next week: show off best 4-5 features in 3 minute presentation. you can have a video as a backup if there are tech problems.
+- use next lab session (Nov. 25) to test what devices you want to use during live demo.
+- add capacity to list
+- add search through events by keywords and days available
+- try to be feature complete and with unit tests
 
 ### Commitments (Nov. 18 - Nov. 25)
 - Sam
