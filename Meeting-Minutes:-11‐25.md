@@ -5,7 +5,6 @@ The past week's contributions are in last week's minutes
 * finish geolocation
 * implement the push notifications
 * qr scanning
-* filter events
 * entrant deleting profile
 * writing tests
 * updating documentation
