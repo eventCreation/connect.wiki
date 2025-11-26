@@ -7,4 +7,6 @@ The past week's contributions are in last week's minutes
 * qr scanning
 * entrant deleting profile
 * writing tests
+* add more javadocs
+* add and improve comments
 * updating documentation
