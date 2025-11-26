@@ -1,3 +1,5 @@
+The past week's contributions are in last week's minutes
+
 ### To Do for the coming week
 * finish deleting events
 * finish geolocation
