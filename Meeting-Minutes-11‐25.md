@@ -1,3 +1,9 @@
 ### To Do for the coming week
 * finish deleting events
 * finish geolocation
+* implement the push notifications
+* qr scanning
+* filter events
+* entrant deleting profile
+* writing tests
+* updating documentation
