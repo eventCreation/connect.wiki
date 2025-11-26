@@ -33,3 +33,20 @@
 - Sasha
   - debugging database
   - began event filtering
+
+- Levent
+  -worked on geolocation
+  -finished cancel entrant
+  - geolocation map
+
+- Cam
+  - continued to implement qr scanning(almost finished just encountering bugs)
+
+-Xander
+  - fixed MyEvents (lists display and pressing event directs to details)
+  - implemented leave waitlist from event details
+  - implemented delete entrant from Waiting, Pending, Enrolled, Declined List
+  - Implemented refreshing the fragment when joining/leaving the waitlist 
+  - implemented refreshing lists in Entrant Manager when organizer deletes and entrant from a list
+  - wrote tests for joining and leaving waitlists
+  - removing events from user all event list
