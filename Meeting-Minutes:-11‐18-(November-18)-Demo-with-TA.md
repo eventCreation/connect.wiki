@@ -42,7 +42,7 @@
 - Cam
   - continued to implement qr scanning(almost finished just encountering bugs)
 
--Xander
+- Xander
   - fixed MyEvents (lists display and pressing event directs to details)
   - implemented leave waitlist from event details
   - implemented delete entrant from Waiting, Pending, Enrolled, Declined List
