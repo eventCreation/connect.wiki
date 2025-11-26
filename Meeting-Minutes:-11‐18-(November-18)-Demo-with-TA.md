@@ -23,7 +23,7 @@
     - issue details: admin activity viewmodel use modifies navigation activity viewmodel
 - Amelia
   - implement 01.01.04: event filtering + filter UI
-  - added progress bars to the event manager to add a visual for the organizer 
+  - added progress bars to the event manager to add a visual for the organizer( Hareeme's suggestion)
   - changed the layout for notifications to add indicators for notification types
   - implmented a switch to the admin layout through a password on the profile page
   - completed US 01.01.03 so that only open events are shown
