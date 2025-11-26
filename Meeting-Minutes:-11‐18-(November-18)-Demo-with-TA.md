@@ -22,7 +22,7 @@
   - (complete) fix viewmodel issue 
     - issue details: admin activity viewmodel use modifies navigation activity viewmodel
 - Amelia
-  - began event filtering
+  - implement event filtering + filter UI
   - added progress bars to the event manager to add a visual for the organizer 
   - changed the layout for notifications to add indicators for notification types
   - implmented a switch to the admin layout through a password on the profile page
@@ -32,7 +32,7 @@
 
 - Sasha
   - debugging database
-  - began event filtering
+  - implement event filtering
 
 - Levent
   -worked on geolocation
