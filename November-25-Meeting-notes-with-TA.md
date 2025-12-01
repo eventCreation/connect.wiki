@@ -15,7 +15,7 @@ Discussed adding setup instructions in the README of the project
 
 Update Git issues and stories
 
-# Project prep
+# Demo prep
 How to show off?
 - 2-3 cameras on overhead projector
 - some people use zoom meetings, but better to show off as a working product
