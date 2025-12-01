@@ -2,6 +2,9 @@
 
 * updated the figma and UML
 * added tests for our major elements
+* attempted to maintain smaller PR's
+* better contained our newer code into packages
+* included project overview, project setup information and demo videos
 
 ***
 
