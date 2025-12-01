@@ -15,9 +15,13 @@ https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/src
 
 ### Code Documentation
 
+https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/javadocs
+
 ***
 
 ### Test Cases
+
+https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/src/test/java/com/example/sleepy_connect
 
 ***
 
