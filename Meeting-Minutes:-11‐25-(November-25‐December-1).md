@@ -10,3 +10,8 @@ The past week's contributions are in last week's minutes
 * add more javadocs
 * add and improve comments
 * updating documentation
+
+## Commitments (Nov. 25 - Dec. 1)
+- Sam
+  - finish up admin (deleting events, profiles)
+  - generate javadoc files
