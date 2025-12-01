@@ -24,3 +24,6 @@ Time Picker
 
 Atomic Integers
 * https://stackoverflow.com/questions/4818699/practical-uses-for-atomicinteger
+
+Bottom Navbar
+* https://www.youtube.com/watch?v=jOFLmKMOcK0&t=283s
