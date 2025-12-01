@@ -18,3 +18,6 @@ ViewModels
 Task Synchronization
 - https://developer.android.com/reference/com/google/android/play/core/tasks/Tasks
 - https://firebase.blog/posts/2016/10/become-a-firebase-taskmaster-part-4/
+
+Time Picker
+-https://www.youtube.com/watch?v=c6c1giRekB4
