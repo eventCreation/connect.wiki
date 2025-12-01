@@ -20,4 +20,4 @@ Task Synchronization
 - https://firebase.blog/posts/2016/10/become-a-firebase-taskmaster-part-4/
 
 Time Picker
--https://www.youtube.com/watch?v=c6c1giRekB4
+* https://www.youtube.com/watch?v=c6c1giRekB4
