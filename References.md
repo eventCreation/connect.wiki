@@ -15,3 +15,6 @@ ViewModels
 - https://developer.android.com/topic/libraries/architecture/viewmodel
 - https://medium.com/androiddevelopers/viewmodels-a-simple-example-ed5ac416317e
 
+Task Synchronization
+- https://developer.android.com/reference/com/google/android/play/core/tasks/Tasks
+- https://firebase.blog/posts/2016/10/become-a-firebase-taskmaster-part-4/
