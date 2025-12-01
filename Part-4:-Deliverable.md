@@ -24,6 +24,7 @@ https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/src
 ### OOD
 
 Check updated UML under part 4: UML diagram
+https://github.com/CMPUT301F25sleepy/sleepy-connect/wiki/Part-4:-UML-diagram
 
 ***
 
@@ -38,6 +39,7 @@ https://github.com/orgs/CMPUT301F25sleepy/projects/1/views/1?layout=board
 ### User Interface Mockups and Storyboards
 
 Check updated mockups and storyboard in part 4: Mockups & Storyboards
+https://github.com/CMPUT301F25sleepy/sleepy-connect/wiki/Part-4:-Mockups-&-Storyboards
 
 ***
 
