@@ -3,17 +3,26 @@
 * updated the figma and UML
 * added tests for our major elements
 
-### Code Base
+***
 
+### Code Base
 https://github.com/CMPUT301F25sleepy/sleepy-connect/tree/main/app/src
+
+***
 
 ### Code Documentation
 
+***
+
 ### Test Cases
+
+***
 
 ### OOD
 
 Check updated UML under part 4: UML diagram
+
+***
 
 ### Product Backlog
 
@@ -21,9 +30,13 @@ Backlog in the project is completed updated and cleared
 
 https://github.com/orgs/CMPUT301F25sleepy/projects/1/views/1?layout=board
 
+***
+
 ### User Interface Mockups and Storyboards
 
 Check updated mockups and storyboard in part 4: Mockups & Storyboards
+
+***
 
 ### Sprint planning and reviews
 
