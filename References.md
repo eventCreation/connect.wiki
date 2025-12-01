@@ -21,3 +21,6 @@ Task Synchronization
 
 Time Picker
 * https://www.youtube.com/watch?v=c6c1giRekB4
+
+Atomic Integers
+* https://stackoverflow.com/questions/4818699/practical-uses-for-atomicinteger
